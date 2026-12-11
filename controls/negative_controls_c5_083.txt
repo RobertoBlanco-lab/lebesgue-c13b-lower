@@ -1,0 +1,94 @@
+tau_raised                 claim tau = 8373/10000 (above the numerical minimum of this family)
+    A_kirschenman_arb: exit 1 | VERIFIER A RESULT: FAIL  (tau = 8373/10000, 1.6 s)
+    B_kirschenman_mpfr: exit 1 | VERIFIER B RESULT: FAIL  (tau = 8373/10000)
+    C_pinho_packet_mpfr256: exit 1 | INDEPENDENT VERIFIER RESULT: FAIL
+    R_pinho_packet_referee: exit 1 | REFEREE CHECK RESULT: FAIL
+    => REJECTED by all
+coarse_box                 merge two sibling leaf boxes into their parent box (insufficient subdivision)
+    A_kirschenman_arb: exit 1 | VERIFIER A RESULT: FAIL  (tau = 83/100, 1.6 s)
+    B_kirschenman_mpfr: exit 1 | VERIFIER B RESULT: FAIL  (tau = 83/100)
+    C_pinho_packet_mpfr256: exit 1 | INDEPENDENT VERIFIER RESULT: FAIL
+    R_pinho_packet_referee: exit 1 | REFEREE CHECK RESULT: FAIL
+    => REJECTED by all
+reversed_orientation       reverse the cyclic order (clockwise polygon) of one witness
+    A_kirschenman_arb: exit 1 | VERIFIER A RESULT: FAIL  (tau = 83/100, 1.6 s)
+    B_kirschenman_mpfr: exit 1 | VERIFIER B RESULT: FAIL  (tau = 83/100)
+    C_pinho_packet_mpfr256: exit 1 | INDEPENDENT VERIFIER RESULT: FAIL
+    R_pinho_packet_referee: exit 1 | REFEREE CHECK RESULT: FAIL
+    => REJECTED by all
+lambda_sum_gt_1            set a witness weight to 2 (weights no longer sum to <= 1)
+    A_kirschenman_arb: exit 1 | VERIFIER A RESULT: FAIL  (tau = 83/100, 1.6 s)
+    B_kirschenman_mpfr: exit 1 | VERIFIER B RESULT: FAIL  (tau = 83/100)
+    C_pinho_packet_mpfr256: exit 1 | INDEPENDENT VERIFIER RESULT: FAIL
+    R_pinho_packet_referee: exit 1 | REFEREE CHECK RESULT: FAIL
+    => REJECTED by all
+disc_run_overlap           lengthen one disc arc of a witness by 12000 grid steps (sectors overlap)
+    A_kirschenman_arb: exit 1 | VERIFIER A RESULT: FAIL  (tau = 83/100, 1.6 s)
+    B_kirschenman_mpfr: exit 1 | VERIFIER B RESULT: FAIL  (tau = 83/100)
+    C_pinho_packet_mpfr256: exit 1 | INDEPENDENT VERIFIER RESULT: FAIL
+    R_pinho_packet_referee: exit 1 | REFEREE CHECK RESULT: FAIL
+    => REJECTED by all
+rotation_domain_short      rotation range of B_9 cut to [0, 2/3] < 2pi/9 (orientations dropped)
+    A_kirschenman_arb: exit 1 | VERIFIER A RESULT: FAIL  (tau = 83/100, 1.6 s)
+    B_kirschenman_mpfr: exit 3 |   tree complete: 4667 leaves (4667 Taylor, 0 excluded)
+    C_pinho_packet_mpfr256: exit 1 | Independent Verifier C (MPFR 4.2.2, 256-bit endpoint intervals + GMP mpq_t): bodies 3 5 7 9, tau = 83/100
+    R_pinho_packet_referee: exit 1 | REFEREE CHECK RESULT: FAIL (global lemma/domain check failed)
+    => REJECTED by all
+translation_lemma_broken   translation cut-off T = 1/8 (header inconsistent; lemma f(d_n(T)) > tau fails)
+    A_kirschenman_arb: exit 1 | VERIFIER A RESULT: FAIL  (tau = 83/100, 1.6 s)
+    B_kirschenman_mpfr: exit 1 | VERIFIER B RESULT: FAIL  (tau = 83/100)
+    C_pinho_packet_mpfr256: exit 1 | Independent Verifier C (MPFR 4.2.2, 256-bit endpoint intervals + GMP mpq_t): bodies 3 5 7 9, tau = 83/100
+    R_pinho_packet_referee: exit 1 | REFEREE CHECK RESULT: FAIL (global lemma/domain check failed)
+    => REJECTED by all
+wrong_body_point           swap a corner of B_3 for a corner of B_9 in one witness
+    A_kirschenman_arb: exit 1 | VERIFIER A RESULT: FAIL  (tau = 83/100, 1.6 s)
+    B_kirschenman_mpfr: exit 1 | VERIFIER B RESULT: FAIL  (tau = 83/100)
+    C_pinho_packet_mpfr256: exit 1 | INDEPENDENT VERIFIER RESULT: FAIL
+    R_pinho_packet_referee: exit 1 | REFEREE CHECK RESULT: FAIL
+    => REJECTED by all
+truncated                  drop the final 1000 bytes of the certificate
+    A_kirschenman_arb: exit 1 | (no output)
+    B_kirschenman_mpfr: exit 1 | REJECT: malformed certificate tree
+    C_pinho_packet_mpfr256: exit 1 |   B_9: 279 arc grid points certified inside every unit disc about a vertex
+    R_pinho_packet_referee: exit 1 |   cut-off lemma B9: f(d_n(T)) = [0.839934027671 +/- 1.85e-13]  > tau: True
+    => REJECTED by all
+split_dim_changed          change the split coordinate of one internal node
+    A_kirschenman_arb: exit 1 | VERIFIER A RESULT: FAIL  (tau = 83/100, 1.6 s)
+    B_kirschenman_mpfr: exit 1 | VERIFIER B RESULT: FAIL  (tau = 83/100)
+    C_pinho_packet_mpfr256: exit 1 | INDEPENDENT VERIFIER RESULT: FAIL
+    R_pinho_packet_referee: exit 1 | REFEREE CHECK RESULT: FAIL
+    => REJECTED by all
+dropped_bodies             certificate for bodies [3, 5] only, claimed at tau = 2093/2500
+    A_kirschenman_arb: exit 1 | VERIFIER A RESULT: FAIL  (tau = 2093/2500, 1.6 s)
+    B_kirschenman_mpfr: exit 1 | VERIFIER B RESULT: FAIL  (tau = 2093/2500)
+    C_pinho_packet_mpfr256: exit 1 | INDEPENDENT VERIFIER RESULT: FAIL
+    R_pinho_packet_referee: exit 1 | REFEREE CHECK RESULT: FAIL
+    => REJECTED by all
+point_index_out_of_range   replace one witness vertex by a point index beyond the grid
+    A_kirschenman_arb: exit 1 | VERIFIER A RESULT: FAIL  (tau = 83/100, 1.6 s)
+    B_kirschenman_mpfr: exit 1 | VERIFIER B RESULT: FAIL  (tau = 83/100)
+    C_pinho_packet_mpfr256: exit 1 | INDEPENDENT VERIFIER RESULT: FAIL
+    R_pinho_packet_referee: exit 1 | REFEREE CHECK RESULT: FAIL
+    => REJECTED by all
+false_exclusion            declare a central box (all translations within T/2) excluded by the cut-off lemma
+    A_kirschenman_arb: exit 1 | VERIFIER A RESULT: FAIL  (tau = 83/100, 1.6 s)
+    B_kirschenman_mpfr: exit 1 | VERIFIER B RESULT: FAIL  (tau = 83/100)
+    C_pinho_packet_mpfr256: exit 1 | INDEPENDENT VERIFIER RESULT: FAIL
+    R_pinho_packet_referee: exit 1 | REFEREE CHECK RESULT: FAIL
+    => REJECTED by all
+negative_weight            make one witness weight negative
+    A_kirschenman_arb: exit 1 | VERIFIER A RESULT: FAIL  (tau = 83/100, 1.6 s)
+    B_kirschenman_mpfr: exit 1 | VERIFIER B RESULT: FAIL  (tau = 83/100)
+    C_pinho_packet_mpfr256: exit 1 | INDEPENDENT VERIFIER RESULT: FAIL
+    R_pinho_packet_referee: exit 1 | REFEREE CHECK RESULT: FAIL
+    => REJECTED by all
+nan_weight                 set one witness weight to NaN
+    A_kirschenman_arb: exit 1 | VERIFIER A RESULT: FAIL  (tau = 83/100, 1.6 s)
+    B_kirschenman_mpfr: exit 1 | VERIFIER B RESULT: FAIL  (tau = 83/100)
+    C_pinho_packet_mpfr256: exit 1 | INDEPENDENT VERIFIER RESULT: FAIL
+    R_pinho_packet_referee: exit 1 | REFEREE CHECK RESULT: FAIL
+    => REJECTED by all
+
+verifiers: A_kirschenman_arb, B_kirschenman_mpfr, C_pinho_packet_mpfr256, R_pinho_packet_referee
+controls: 15
+ALL CONTROLS REJECTED BY ALL VERIFIERS: True

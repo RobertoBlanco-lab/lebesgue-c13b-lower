@@ -1,0 +1,7 @@
+Kirschenman: https://github.com/willk30/optimization-certificates.git  commit c6c6d4ebd679498c44b696d068f20d947310f642
+  b05ca6e090f9ffee5b87d68666133cb0d843b824577cdc9a18a65bce65dc2828  c13b-lower/verify/verify_arb.py
+  415f6facf5fa5bce68c109f7ecfaa1f1ee76f71c230978bdd7212b5f097fde71  c13b-lower/verify/verify_mpfr.c
+  8ce3ff8ca3e2ce92817d860df0947f1ba996eb73828d61bc06c8925d0c3769a0  c13b-lower/search/make_header.py
+Pinho: https://github.com/rpinho/math-certificates.git  commit af62ceb864979f5f1c84c085c93db925a1eabdc0
+  af2d16165231c93b148081b289c1ba277b128dd93fd9202a5b9c1cc7bf8c3b44  c13b/round2/referee/referee_check.py
+  b7db78f9d88cb4c1f5d687f54febbcbe75b043c62a431aece497847dcb508395  c13b/round2/producer/verify_indep.c

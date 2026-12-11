@@ -1,0 +1,27 @@
+{
+ "claim": "C_13b > 2093/2500",
+ "certificate_sha256": "5c7f88c32c595bb1e7e6ba971fae3d6862248bcda59b687016788d72615e413e",
+ "header_sha256": "f3ead315adab43ef6b6cda0beeffed3d3dea27a99f9cb5d3da9b2277769863c1",
+ "compressed_sha256": "163c976de01f9b883779c3a67986acafbbf2845602dca9564833bd5cd34f22df",
+ "leaves": 16136184,
+ "nodes": 32272367,
+ "min_certified_leaf_bound": {
+  "A": "0.8372002000315703",
+  "B": "0.837200200032",
+  "R": "0.8372002000315703"
+ },
+ "wall_seconds": {
+  "A": 6578,
+  "B": 8272,
+  "R": 5468
+ },
+ "not_run_on_main_certificate": {
+  "C": "needs about 47 GB of memory for this certificate; the machine has 8 GB"
+ },
+ "leaves_by_level": [
+  25493,
+  324057,
+  6969767,
+  8811939
+ ]
+}

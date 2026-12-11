@@ -1,0 +1,34 @@
+verifier A (Arb ball arithmetic, 128-bit): bodies [3, 5, 7, 9], tau = 2093/2500
+  B_3: 93 arc grid points verified inside all unit discs about the vertices
+  B_5: 155 arc grid points verified inside all unit discs about the vertices
+  B_7: 217 arc grid points verified inside all unit discs about the vertices
+  B_9: 279 arc grid points verified inside all unit discs about the vertices
+  exclusion lemma n=3: |t|>=T implies area >= f(d) = [0.838951818719 +/- 4.67e-13] > tau
+  exclusion lemma n=5: |t|>=T implies area >= f(d) = [0.839129119053 +/- 2.86e-13] > tau
+  exclusion lemma n=7: |t|>=T implies area >= f(d) = [0.839662110581 +/- 1.29e-13] > tau
+  exclusion lemma n=9: |t|>=T implies area >= f(d) = [0.839934027671 +/- 1.85e-13] > tau
+  tree: 32272367 nodes, 16136184 leaves (16131256 Taylor, 4928 excluded); structure complete
+  ... 200/16136184 leaves checked, failures 0
+  ... 807000/16136184 leaves checked, failures 0
+  ... 1613800/16136184 leaves checked, failures 0
+  ... 2420600/16136184 leaves checked, failures 0
+  ... 3227400/16136184 leaves checked, failures 0
+  ... 4034200/16136184 leaves checked, failures 0
+  ... 4841000/16136184 leaves checked, failures 0
+  ... 5647800/16136184 leaves checked, failures 0
+  ... 6454600/16136184 leaves checked, failures 0
+  ... 7261400/16136184 leaves checked, failures 0
+  ... 8068200/16136184 leaves checked, failures 0
+  ... 8875000/16136184 leaves checked, failures 0
+  ... 9681800/16136184 leaves checked, failures 0
+  ... 10488600/16136184 leaves checked, failures 0
+  ... 11295400/16136184 leaves checked, failures 0
+  ... 12102200/16136184 leaves checked, failures 0
+  ... 12909000/16136184 leaves checked, failures 0
+  ... 13715800/16136184 leaves checked, failures 0
+  ... 14522600/16136184 leaves checked, failures 0
+  ... 15329400/16136184 leaves checked, failures 0
+  ... 16136184/16136184 leaves checked, failures 0
+  leaves checked: 16136184, failures: 0, min certified leaf bound: 0.8372002000315703
+VERIFIER A RESULT: PASS  (tau = 2093/2500, 6562.5 s)
+segundos de reloj: 6578

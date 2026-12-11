@@ -1,0 +1,34 @@
+Certificado cert_c3579_08372: cota inferior 2093/2500 para la constante de Lebesgue (C_13b)
+fecha (UTC): 2026-12-11 14:23
+ordenador: Apple M2, 8 cores, macOS 26.5.2 (arm64) · procesos usados: 6
+
+-- resumen de la búsqueda
+{"bodies":"3,5,7,9","KG":32,"MD":65536,"tau":0.83720000000000006,"texcl":0.2109375,"nodes":32272367,"leaves":16136184,"excluded":4928,"combo_leaves":7968971,"tree_bytes":6407112949,"min_search_bound":0.837200200032,"maxdepth":111,"domain":[[-0.2109375,0.2109375],[0,0.2109375],[-0.2109375,0.2109375],[-0.2109375,0.2109375],[0,1.2578125],[-0.2109375,0.2109375],[-0.2109375,0.2109375],[0,0.8994140625],[-0.2109375,0.2109375],[-0.2109375,0.2109375],[0,0.69921875]]}
+
+-- huellas SHA-256
+5c7f88c32c595bb1e7e6ba971fae3d6862248bcda59b687016788d72615e413e  cert_c3579_08372.bin
+f3ead315adab43ef6b6cda0beeffed3d3dea27a99f9cb5d3da9b2277769863c1  cert_c3579_08372.hdr.json
+
+-- verificadores (sin modificar)
+Kirschenman: https://github.com/willk30/optimization-certificates.git  commit c6c6d4ebd679498c44b696d068f20d947310f642
+  b05ca6e090f9ffee5b87d68666133cb0d843b824577cdc9a18a65bce65dc2828  c13b-lower/verify/verify_arb.py
+  415f6facf5fa5bce68c109f7ecfaa1f1ee76f71c230978bdd7212b5f097fde71  c13b-lower/verify/verify_mpfr.c
+  8ce3ff8ca3e2ce92817d860df0947f1ba996eb73828d61bc06c8925d0c3769a0  c13b-lower/search/make_header.py
+Pinho: https://github.com/rpinho/math-certificates.git  commit af62ceb864979f5f1c84c085c93db925a1eabdc0
+  af2d16165231c93b148081b289c1ba277b128dd93fd9202a5b9c1cc7bf8c3b44  c13b/round2/referee/referee_check.py
+  b7db78f9d88cb4c1f5d687f54febbcbe75b043c62a431aece497847dcb508395  c13b/round2/producer/verify_indep.c
+
+python 3.13.5
+python-flint 0.9.0
+Apple clang version 21.0.0 (clang-2100.1.1.101)
+MPFR 4.2.2, GMP 6.3.0
+
+-- resultados
+A: VERIFIER A RESULT: PASS  (tau = 2093/2500, 6562.5 s)   [segundos de reloj: 6578]
+       leaves checked: 16136184, failures: 0, min certified leaf bound: 0.8372002000315703
+B: VERIFIER B RESULT: PASS  (tau = 2093/2500)   [segundos de reloj: 8272]
+       leaves checked: 16136184, failures: 0, min certified leaf bound: 0.837200200032
+R: REFEREE CHECK RESULT: PASS   [segundos de reloj: 5468]
+       leaves checked 16136184, failures 0
+       min certified leaf lower bound: [0.8372002000315703 +/- 2.19e-17] (exact dyadic 284884465653425874787300566600382912889/340282366920938463463374607431768211456)  at payload offset 5631486204
+C: OMITIDO (needs about 47 GB of memory for this certificate; the machine has 8 GB)

@@ -1,0 +1,33 @@
+{
+ "family": "disc D (radius 1/2, centre O) + regular Reuleaux polygons B3, B5, B7, B9, all of width 1",
+ "parameter_order": [
+  "x3",
+  "y3",
+  "x5",
+  "y5",
+  "phi5",
+  "x7",
+  "y7",
+  "phi7",
+  "x9",
+  "y9",
+  "phi9"
+ ],
+ "body_frame": "B_n has vertices rho_n (cos 2 pi k/n, sin 2 pi k/n), rho_n = 1/(2 cos(pi/(2n))); placement t + R_phi B_n; B3 has phi = 0",
+ "placement": [
+  0.002933367022082777,
+  0.0007491732710920436,
+  -0.00917225622091915,
+  -0.023673543513246402,
+  0.38520333160536535,
+  0.009154383442722359,
+  -0.009401694332624751,
+  0.7871449850268242,
+  0.0008797943111809309,
+  0.000225265589538645,
+  0.349038443623106
+ ],
+ "hull_area_exact_arc_formula_double_precision": 0.8372950062210254,
+ "hull_area_inner_polygon_2^20_directions": 0.8372950062103763,
+ "note": "numerical (not certified) minimiser, found by multistart quasi-Newton minimisation of the exact arc-wise hull area; the inner-polygon value is computed with explore/area.py of Kirschenman's c13b-lower (unmodified) and agrees with ours to 1e-11. Up to floating-point error, no lower bound obtained from these five bodies can exceed this value: 0.8373 is out of reach of the family, and the certified 0.8372 is 9.5e-5 below it."
+}

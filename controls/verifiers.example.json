@@ -1,0 +1,6 @@
+{
+ "A_kirschenman_arb": ["python3", "-I", "work/kir/c13b-lower/verify/verify_arb.py", "{hdr}", "{cert}", "--procs", "4", "--quiet"],
+ "B_kirschenman_mpfr": ["work/verify_mpfr", "{hdr}", "{cert}", "4"],
+ "C_pinho_packet_mpfr256": ["work/verify_indep", "{hdr}", "{cert}", "4"],
+ "R_pinho_packet_referee": ["python3", "-I", "work/pinho/c13b/round2/referee/referee_check.py", "{hdr}", "{cert}", "--procs", "4"]
+}

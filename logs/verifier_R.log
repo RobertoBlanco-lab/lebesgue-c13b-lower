@@ -1,0 +1,98 @@
+referee checker (arb 128 bits + exact rationals): bodies [3, 5, 7, 9], NP 11, tau 2093/2500, T 27/128
+  arc grid points proved inside B_n: B3:93, B5:155, B7:217, B9:279
+  rotation range body B5: [0, 161/128]; hi - 44/(7n) = 3/4480 (exact, >=0 needed); arb hi > 2pi/n: True
+  rotation range body B7: [0, 921/1024]; hi - 44/(7n) = 73/50176 (exact, >=0 needed); arb hi > 2pi/n: True
+  rotation range body B9: [0, 179/256]; hi - 44/(7n) = 13/16128 (exact, >=0 needed); arb hi > 2pi/n: True
+  cut-off lemma B3: f(d_n(T)) = [0.838951818719 +/- 4.67e-13]  > tau: True
+  cut-off lemma B5: f(d_n(T)) = [0.839129119053 +/- 2.86e-13]  > tau: True
+  cut-off lemma B7: f(d_n(T)) = [0.839662110581 +/- 1.29e-13]  > tau: True
+  cut-off lemma B9: f(d_n(T)) = [0.839934027671 +/- 1.85e-13]  > tau: True
+  ... 200000 leaves checked, failures 0, 66 s
+  ... 400000 leaves checked, failures 0, 145 s
+  ... 600000 leaves checked, failures 0, 217 s
+  ... 800000 leaves checked, failures 0, 282 s
+  ... 1000000 leaves checked, failures 0, 351 s
+  ... 1200000 leaves checked, failures 0, 420 s
+  ... 1400000 leaves checked, failures 0, 493 s
+  ... 1600000 leaves checked, failures 0, 564 s
+  ... 1800000 leaves checked, failures 0, 636 s
+  ... 2000000 leaves checked, failures 0, 707 s
+  ... 2200000 leaves checked, failures 0, 774 s
+  ... 2400000 leaves checked, failures 0, 834 s
+  ... 2600000 leaves checked, failures 0, 895 s
+  ... 2800000 leaves checked, failures 0, 958 s
+  ... 3000000 leaves checked, failures 0, 1022 s
+  ... 3200000 leaves checked, failures 0, 1089 s
+  ... 3400000 leaves checked, failures 0, 1156 s
+  ... 3600000 leaves checked, failures 0, 1222 s
+  ... 3800000 leaves checked, failures 0, 1287 s
+  ... 4000000 leaves checked, failures 0, 1360 s
+  ... 4200000 leaves checked, failures 0, 1427 s
+  ... 4400000 leaves checked, failures 0, 1483 s
+  ... 4600000 leaves checked, failures 0, 1541 s
+  ... 4800000 leaves checked, failures 0, 1610 s
+  ... 5000000 leaves checked, failures 0, 1678 s
+  ... 5200000 leaves checked, failures 0, 1745 s
+  ... 5400000 leaves checked, failures 0, 1812 s
+  ... 5600000 leaves checked, failures 0, 1870 s
+  ... 5800000 leaves checked, failures 0, 1938 s
+  ... 6000000 leaves checked, failures 0, 2003 s
+  ... 6200000 leaves checked, failures 0, 2065 s
+  ... 6400000 leaves checked, failures 0, 2135 s
+  ... 6600000 leaves checked, failures 0, 2204 s
+  ... 6800000 leaves checked, failures 0, 2268 s
+  ... 7000000 leaves checked, failures 0, 2337 s
+  ... 7200000 leaves checked, failures 0, 2407 s
+  ... 7400000 leaves checked, failures 0, 2485 s
+  ... 7600000 leaves checked, failures 0, 2557 s
+  ... 7800000 leaves checked, failures 0, 2629 s
+  ... 8000000 leaves checked, failures 0, 2690 s
+  ... 8200000 leaves checked, failures 0, 2765 s
+  ... 8400000 leaves checked, failures 0, 2838 s
+  ... 8600000 leaves checked, failures 0, 2915 s
+  ... 8800000 leaves checked, failures 0, 2985 s
+  ... 9000000 leaves checked, failures 0, 3056 s
+  ... 9200000 leaves checked, failures 0, 3129 s
+  ... 9400000 leaves checked, failures 0, 3197 s
+  ... 9600000 leaves checked, failures 0, 3264 s
+  ... 9800000 leaves checked, failures 0, 3332 s
+  ... 10000000 leaves checked, failures 0, 3394 s
+  ... 10200000 leaves checked, failures 0, 3454 s
+  ... 10400000 leaves checked, failures 0, 3517 s
+  ... 10600000 leaves checked, failures 0, 3586 s
+  ... 10800000 leaves checked, failures 0, 3661 s
+  ... 11000000 leaves checked, failures 0, 3734 s
+  ... 11200000 leaves checked, failures 0, 3801 s
+  ... 11400000 leaves checked, failures 0, 3868 s
+  ... 11600000 leaves checked, failures 0, 3930 s
+  ... 11800000 leaves checked, failures 0, 3995 s
+  ... 12000000 leaves checked, failures 0, 4063 s
+  ... 12200000 leaves checked, failures 0, 4134 s
+  ... 12400000 leaves checked, failures 0, 4199 s
+  ... 12600000 leaves checked, failures 0, 4259 s
+  ... 12800000 leaves checked, failures 0, 4318 s
+  ... 13000000 leaves checked, failures 0, 4379 s
+  ... 13200000 leaves checked, failures 0, 4447 s
+  ... 13400000 leaves checked, failures 0, 4521 s
+  ... 13600000 leaves checked, failures 0, 4592 s
+  ... 13800000 leaves checked, failures 0, 4659 s
+  ... 14000000 leaves checked, failures 0, 4729 s
+  ... 14200000 leaves checked, failures 0, 4799 s
+  ... 14400000 leaves checked, failures 0, 4865 s
+  ... 14600000 leaves checked, failures 0, 4933 s
+  ... 14800000 leaves checked, failures 0, 5007 s
+  ... 15000000 leaves checked, failures 0, 5077 s
+  ... 15200000 leaves checked, failures 0, 5145 s
+  ... 15400000 leaves checked, failures 0, 5217 s
+  ... 15600000 leaves checked, failures 0, 5290 s
+  ... 15800000 leaves checked, failures 0, 5363 s
+  ... 16000000 leaves checked, failures 0, 5427 s
+  tree: {'nodes': 32272367, 'leaves': 16136184, 'maxdepth': 111, 'maxlevel': 12, 'volume_exact_one': True}
+  leaves checked 16136184, failures 0
+  min certified leaf lower bound: [0.8372002000315703 +/- 2.19e-17] (exact dyadic 284884465653425874787300566600382912889/340282366920938463463374607431768211456)  at payload offset 5631486204
+  margin over tau: [2.00032e-7 +/- 4.30e-13]
+  body sets used per leaf (union over its witnesses): {'excluded': 4928, '3+D': 25493, '3+5+D': 324445, '3+5+7+D': 6964585, '3+5+7+9+D': 8512494, '3+5+9+D': 238038, '3+9+D': 3675, '3+7+D': 2922, '3+7+9+D': 9401, '3+5+7+9': 46033, '3+5+7': 3546, '3+5+9': 315, '3+7+9': 179, '5+7+D': 86, '9+D': 31, '5+9+D': 10, '5+7+9+D': 3}
+  witnesses per leaf: {1: 9470499, 2: 3263113, 3: 2374739, 4: 829701, 5: 168508, 6: 22428, 7: 2151, 8: 109, 9: 8}
+elapsed 5466 s
+REFEREE CHECK RESULT: PASS
+segundos de reloj: 5468
